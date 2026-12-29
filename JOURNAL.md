@@ -522,8 +522,8 @@ With the hardware assembly, exterior painting, branding, and integration of the 
 
 **Milestone:** AgriBot Prototype Assembly Completed
 
-**Status:** Ready for Testing and Calibration
+**Status:** Ready for Testing and Calibration.
 
 ---
 
-**Total time spent:** 18 hours
+**Total time spent:** 18 hourr
