@@ -470,3 +470,60 @@ The second ESP32 receiver has not yet been connected to the AgriBot hardware. Th
 
 **Total time spent:** 6 hours
 ---
+
+## December 29, 1:00 PM: Completed AgriBot Assembly, Painting and Branding
+
+Successfully completed the overall hardware assembly and exterior finishing of the **FloraSync AgriBot**, our smart agricultural pesticide-spraying robot. All the major hardware components were integrated into the robot's chassis, and the exterior body was painted using a **green and black colour combination** to give it a distinctive agricultural identity.
+
+The front panel was also branded with the name **AGRIBOT**, completing the robot's exterior design and giving it a more professional appearance.
+
+### Features and Functionalities Implemented
+
+The AgriBot incorporates the following features:
+
+- **Tracked Mobility System:** A tracked chassis designed to help the robot move across agricultural surfaces.
+
+- **Pesticide Storage Tank:** An integrated tank for storing the pesticide solution required for spraying operations.
+
+- **Motor-Based Spraying System:** Integrated DC pumps to transport the liquid from the storage tank to the spraying unit.
+
+- **Spray Boom Mechanism:** An extended spraying pipe mounted across the robot to distribute the liquid over a wider area.
+
+- **Adjustable Spraying Mechanism:** A servo-based mechanism designed to control the spraying unit's position.
+
+- **Wireless Control System:** Microcontroller-based electronics for controlling the robot's movement and spraying operations.
+
+- **Keypad and Display Interface:** A keypad and display integrated into the front section to support user interaction and system control.
+
+- **Integrated Electronics and Power System:** Motor drivers, control boards, power connections, and supporting electronic components assembled inside the robot's body.
+
+### Exterior Finishing and Branding
+
+The exterior body was painted using a combination of **green and black**, reflecting the agricultural theme of FloraSync. The name **AGRIBOT** was added to the front panel to establish the robot's identity.
+
+With the hardware assembly, exterior painting, branding, and integration of the major spraying components completed, the **FloraSync AgriBot has reached its prototype assembly milestone**.
+
+### Next Phase
+
+- [ ] Test the tracked mobility system.
+- [ ] Test the pesticide spraying mechanism.
+- [ ] Calibrate the spraying system.
+- [ ] Verify wireless control functionality.
+- [ ] Test the robot under practical operating conditions.
+- [ ] Evaluate overall system reliability.
+
+### Project Images
+
+![AgriBot Internal Hardware Assembly](images/agribot6.jpeg)
+
+![AgriBot Completed Exterior Design](images/agribot7.jpeg)
+
+**Project:** FloraSync – Smart Agriculture System
+
+**Milestone:** AgriBot Prototype Assembly Completed
+
+**Status:** Ready for Testing and Calibration
+
+---
+
+**Total time spent:** 18 hours
