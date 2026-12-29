@@ -526,4 +526,4 @@ With the hardware assembly, exterior painting, branding, and integration of the 
 
 ---
 
-**Total time spent:** 18 hourr
+**Total time spent:** 18 hours
