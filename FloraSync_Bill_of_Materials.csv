@@ -1,0 +1,53 @@
+﻿Module,Component,Specification,Quantity,Unit,Status,Unit Cost (INR),Line Total (INR),Notes
+Smart Irrigation,ESP32 Development Board,Wi-Fi/Bluetooth development board,1,unit,Prototype component,,,Confirm exact board model
+Smart Irrigation,Soil Moisture Sensor,Analog output,1,unit,Prototype component,,,
+Smart Irrigation,DHT11 Sensor,Temperature and humidity,1,unit,Prototype component,,,
+Smart Irrigation,Relay Module,Pump control; channel count to confirm,1,unit,Prototype component,,,
+Smart Irrigation,Water Pump,DC pump; specification to confirm,1,unit,Prototype component,,,
+Smart Irrigation,16x2 LCD Display,JHD character LCD,1,unit,Recorded purchase,175.0,175.0,Recorded purchase cost
+Smart Irrigation,LCD I2C Adapter,I2C interface module,1,unit,Recorded purchase,49.06,49.06,Recorded purchase cost
+Smart Irrigation,Jumper Wires,Male-to-male / male-to-female,,set,Required; quantity TBD,,,
+Smart Irrigation,Power Supply,Suitable regulated DC supply,1,unit,Required; specification TBD,,,
+Plant Disease Detection,Agricultural Drone,Aerial image acquisition platform,,unit,Planned / confirm,,,Exact drone model and included components not supplied
+Plant Disease Detection,Camera,Crop image capture,1,unit,Planned / confirm,,,Confirm whether integrated with drone
+Plant Disease Detection,Computing Device,AI model processing,,unit,Planned / confirm,,,Could be an existing computer; confirm
+Plant Disease Detection,Battery,Drone-compatible battery,,unit,Planned / confirm,,,Depends on drone model
+Plant Disease Detection,Storage,Dataset and image storage,,unit,Planned / confirm,,,
+Animal Intrusion Alert,Raspberry Pi,Exact model to confirm,1,unit,Prototype component,,,
+Animal Intrusion Alert,Camera,Image/video monitoring,1,unit,Prototype component,,,Confirm camera model
+Animal Intrusion Alert,GSM Module,SIM800A breakout,1,unit,Prototype component,,,
+Animal Intrusion Alert,Arduino UNO,UART interface for GSM module,1,unit,Prototype component,,,Confirm whether this is part of final build
+Animal Intrusion Alert,Power Supply,Suitable regulated supply for modules,,set,Required; specification TBD,,,Check each module's voltage/current requirements
+Animal Intrusion Alert,SIM Card,SMS-capable SIM with network coverage,1,unit,Required,,,
+Animal Intrusion Alert,Jumper Wires,Connection wires,,set,Required; quantity TBD,,,
+AgriBot,ESP32 Development Board,ESP32 DevKit,1,unit,Prototype component,,,
+AgriBot,Motor Driver,L298N,1,unit,Prototype component,,,
+AgriBot,DC Motors,100 RPM,2,units,Prototype component,,,
+AgriBot,Diaphragm Water Pump,R385 DC 6-12V,2,units,Recorded purchase,195.78,391.56,Two units; combined recorded cost
+AgriBot,Relay Module,4-channel,1,unit,Prototype component,,,
+AgriBot,Servo Motors,MG90S / compatible,2,units,Prototype component,,,Confirm exact model
+AgriBot,Wireless Modules,NRF24L01+PA+LNA,2,units,Prototype component,,,
+AgriBot,Camera Module,ESP32-CAM,1,unit,Prototype component,,,
+AgriBot,Li-ion Batteries,"18650, 3.7V, 2600mAh",3,units,Recorded purchase,160.0,480.0,Three units; combined recorded cost
+AgriBot,Battery Holder,3-cell 18650 series holder,1,unit,Recorded purchase,35.21,35.21,Recorded purchase cost
+AgriBot,Robot Chassis,Wooden base,1,unit,Prototype component,,,
+AgriBot,Wheels,Compatible robot wheels,2,units,Prototype component,,,Confirm exact dimensions/model
+AgriBot,Caster Wheel,Support wheel,1,unit,Prototype component,,,
+AgriBot,Fertilizer Tank,Liquid storage tank,1,unit,Prototype component,,,
+AgriBot,Spray Pipes and Nozzles,Fertilizer distribution assembly,,set,Required; quantity TBD,,,
+AgriBot,Buck Converter,LM2596,1,unit,Prototype component,,,Confirm whether one or more are used
+AgriBot,Jumper Wires,Connection wires,,set,Required; quantity TBD,,,
+AquaSync,ESP32 Development Board,ESP32,1,unit,Prototype component,,,
+AquaSync,pH Sensor,Water pH monitoring module,1,unit,Prototype component,,,
+AquaSync,Turbidity Sensor,DC 5V water turbidity sensor,1,unit,Prototype component,,,
+AquaSync,Temperature Sensor,DS18B20 waterproof,1,unit,Prototype component,,,
+AquaSync,Ammonia Sensor,Water ammonia monitoring,,unit,Planned / confirm,,,Exact sensor model not confirmed
+AquaSync,Resistors,10k ohm,2,units,Prototype component,,,Confirm final circuit values and quantities
+AquaSync,Dotted PCB,Prototype circuit board,1,unit,Prototype component,,,
+AquaSync,Buzzer,Alert indication,1,unit,Planned / confirm,,,
+AquaSync,Jumper Wires,Connection wires,,set,Required; quantity TBD,,,
+AquaSync,Power Supply,Suitable regulated supply,1,unit,Required; specification TBD,,,
+Common Assembly,Cable Ties,100 mm; pack of 100,1,pack,Recorded purchase,32.4,32.4,Recorded purchase cost
+Common Assembly,Soldering Wire,Electronics solder,,roll,Required; quantity TBD,,,
+Common Assembly,Insulation Materials,Heat-shrink / electrical insulation,,set,Required; quantity TBD,,,
+Common Assembly,Screws and Fasteners,Mechanical assembly hardware,,set,Required; quantity TBD,,,
