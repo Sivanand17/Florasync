@@ -1,6 +1,6 @@
 ##  Bill of Materials (BOM)
 
-This section contains the hardware components used and planned for the development of FloraSync. The components are divided according to their respective modules to make the system easier to understand and maintain.
+This section provides an overview of the hardware components used and planned for the development of FloraSync. The components are organized according to their respective modules, making it easier to understand the hardware requirements of the complete system.
 
 ### 1.  Smart Irrigation System
 
@@ -52,7 +52,7 @@ This section contains the hardware components used and planned for the developme
 - Roboflow
 - Custom-trained animal detection model
 
-### 4.  AgriBot – Fertilizer Spraying Robot
+### 4. AgriBot – Fertilizer Spraying Robot
 
 | Sl. No. | Component | Specification | Quantity |
 |---|---|---|---|
@@ -74,7 +74,7 @@ This section contains the hardware components used and planned for the developme
 | 16 | Buck Converter | LM2596 | As required |
 | 17 | Jumper Wires | Electrical connections | As required |
 
-### 5.  AquaSync – Smart Pond Safety System
+### 5. AquaSync – Smart Pond Safety System
 
 | Sl. No. | Component | Specification | Quantity |
 |---|---|---|---|
@@ -115,9 +115,9 @@ These components support the assembly, wiring, and power requirements of the dif
 
 ---
 
-##  Recorded Component Purchase Costs
+## Recorded Component Purchase Costs
 
-The following are previously recorded purchase amounts. They are not the complete development cost of FloraSync.
+The following are previously recorded purchase amounts. They represent only a portion of the total development expenditure.
 
 | Component | Quantity | Recorded Cost (₹) |
 |---|---:|---:|
@@ -129,15 +129,14 @@ The following are previously recorded purchase amounts. They are not the complet
 | 3-Cell Battery Holder | 1 | 35.21 |
 | **Recorded Subtotal** | | **1,163.23** |
 
-*Note: This subtotal only covers the six recorded purchase entries above. Other component costs, shipping, tools, and development expenses are not included.*
+*Note: This subtotal covers only the six recorded purchase entries above. Other component costs, shipping, tools, and development expenses are not included.*
 
 ---
 
 ##  BOM Notes
 
 - Quantities marked as TBD need to be finalized.
-- Some components are shared between different modules.
+- Some components may be shared between different modules.
 - The BOM includes both prototype components and components planned for further development.
 - Component specifications may change during testing and improvement.
 - Final quantities and costs will be updated as development progresses.
-
