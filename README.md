@@ -27,6 +27,8 @@ Water management is one of the most important parts of farming. Our smart irriga
 
 **Technologies:** ESP32, Soil Moisture Sensor, DHT11, Relay Module, Water Pump, LCD.
 
+![Smart Irrigation](Assets/Images/irrigation.jpg)
+
 ### 2.  AI-Based Plant Disease Detection
 
 Plant diseases can affect crop health and agricultural productivity. We are developing a system that uses drone-based images and AI to identify possible plant diseases.
@@ -40,6 +42,7 @@ The idea is to make crop monitoring easier, especially when farmers need to cove
 - Supports early identification of crop health problems.
 
 **Technologies:** Python, TensorFlow, YOLO, OpenCV, Computer Vision, Drone Technology.
+![Plant Disease Detection](Assets/Images/plant-disease.jpg)
 
 ### 3.  Animal Intrusion Alert System
 
@@ -56,6 +59,7 @@ Using a camera and an AI-based detection model, the system identifies animals an
 
 **Technologies:** Raspberry Pi, Python, YOLOv8, OpenCV, Roboflow, SIM800A GSM Module.
 
+![Animal Intrusion](Assets/Images/animal-intrusion.jpg)
 ### 4.  AgriBot – Fertilizer Spraying Robot
 
 AgriBot is our attempt to bring robotics into everyday agricultural activities.
@@ -70,6 +74,8 @@ It is a remotely controlled robotic system designed to move through agricultural
 - Includes camera-based monitoring.
 
 **Technologies:** ESP32, DC Motors, Motor Driver, Servo Motors, NRF24L01, Water Pump, Camera Module.
+![AgriBot](Assets/Images/agribot.jpg)
+
 
 ### 5.  AquaSync – Smart Pond Safety System
 
@@ -86,7 +92,7 @@ It uses multiple sensors to collect water-quality information and provides real-
 - Sends sensor data to an IoT dashboard.
 
 **Technologies:** ESP32, pH Sensor, Turbidity Sensor, DS18B20, Ammonia Sensor, MQTT.
-
+![AquaSync](Assets/Images/aquasync.jpg)
 ---
 
 ##  How FloraSync Works
