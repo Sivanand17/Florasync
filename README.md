@@ -75,7 +75,7 @@ It is a remotely controlled robotic system designed to move through agricultural
 
 **Technologies:** ESP32, DC Motors, Motor Driver, Servo Motors, NRF24L01, Water Pump, Camera Module.
 ![AgriBot](Assets/Images/agribot.jpg)
-
+![AgriBot](Assets/Images/1agribot.jpg)
 
 ### 5.  AquaSync – Smart Pond Safety System
 
